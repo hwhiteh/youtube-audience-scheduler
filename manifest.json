@@ -1,0 +1,34 @@
+{
+
+  "manifest_version": 3,
+  "name": "YouTube Analytics Color Analyzer (Color Spectrum Analysis)",
+  "version": "1.0",
+  "description": "Analyzes the YouTube Studio Audience chart colors and times, displaying the breakdown on the page for better scheduling decisions.",
+  
+
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png"
+    },
+    "default_title": "Color Analysis Guide"
+  },
+  
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://studio.youtube.com/channel/*/analytics/tab-build_audience/period-default"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}

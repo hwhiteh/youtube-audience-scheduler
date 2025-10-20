@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Spectrum Analysis</title>
+    <style>
+        /* Define a consistent style for the popup */
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            margin: 0;
+            padding: 15px;
+            width: 320px;
+            background-color: #fcfcfc;
+            color: #333;
+        }
+        h3 {
+            border-bottom: 2px solid #912FC0;
+            padding-bottom: 8px;
+            margin-top: 0;
+            font-size: 1.2rem;
+            color: #333;
+            text-align: left;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            padding-bottom: 5px;
+            border-bottom: 1px dashed #eee;
+            direction: ltr; /* Changed from rtl to ltr for English */
+        }
+        .color-box {
+            width: 30px;
+            height: 30px;
+            border: 1px solid #ccc;
+            margin-right: 10px; /* Changed from margin-left to margin-right */
+            border-radius: 50%; /* Make it round */
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .details {
+            display: flex;
+            flex-direction: column;
+            text-align: left; /* Changed from right to left */
+            font-size: 0.9rem;
+            flex-grow: 1;
+        }
+        .level {
+            font-weight: bold;
+            color: #111;
+        }
+        .code {
+            font-family: monospace;
+            color: #666;
+            font-size: 0.8rem;
+            direction: ltr; 
+        }
+        .inactive {
+            color: #999;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h3>Color Spectrum Guide (Color Legend) <span style="color: #912FC0;">🎨</span></h3>
+    <div id="legend-container">
+        <p class="inactive">... Loading Guide ...</p>
+    </div>
+    <hr style="border: 0; border-top: 1px solid #ddd; margin: 15px 0;">
+    <p style="font-size: 0.75rem; color: #777; text-align: center; margin: 0;">The complete time analysis table is displayed below the YouTube chart.</p>
+
+    <script src="popup.js"></script>
+</body>
+</html>
